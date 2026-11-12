@@ -1,0 +1,2 @@
+streamlit>=1.37,<2
+tiktoken>=0.7,<1
